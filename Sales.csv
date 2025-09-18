@@ -1,0 +1,6 @@
+OrderID,Product,Quantity,Price,TotalSales,OrderDate
+1,Laptop,2,500,1000,1/10/2024
+2,Phone,3,300,900,1/12/2024
+3,Tablet,5,200,1000,2/5/2024
+4,Laptop,1,500,500,3/15/2024
+5,Phone,4,300,1200,3/18/2024
